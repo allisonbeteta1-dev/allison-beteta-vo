@@ -81,6 +81,20 @@ document.addEventListener("DOMContentLoaded", function () {
     footerSocial.innerHTML = fHtml;
   }
 
+  // ── RENDER: Hero Background ───────────────────────────────
+
+  var heroBg = document.getElementById("hero-bg");
+  if (heroBg && data.hero && data.hero.image) {
+    heroBg.innerHTML = '<img src="' + data.hero.image + '" alt="' + data.name + '">';
+  }
+
+  // ── RENDER: About Image ───────────────────────────────────
+
+  var aboutImage = document.getElementById("about-image");
+  if (aboutImage && data.about && data.about.image) {
+    aboutImage.innerHTML = '<img src="' + data.about.image + '" alt="About ' + data.name + '">';
+  }
+
   // ── RENDER: Photo Grid ─────────────────────────────────────
 
   var photoGrid = document.getElementById("photo-grid");

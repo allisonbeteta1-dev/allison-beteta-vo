@@ -38,14 +38,14 @@ const SITE_DATA = {
   // ── SOCIAL LINKS ───────────────────────────────────────────
   social: {
     instagram: "https://www.instagram.com/allisonbeteta",
-    tiktok: "",    // Add TikTok URL
+    tiktok: "https://www.tiktok.com/@allison-beteta-vo",
     youtube: "",   // Add YouTube URL
     imdb: "",      // Add IMDb URL
   },
 
   // ── HERO SECTION ───────────────────────────────────────────
   hero: {
-    image: "assets/images/hero/hero-main.jpg",
+    image: "assets/images/hero/hero-main.webp",
     // If using video instead, uncomment below:
     // video: "assets/video/hero-loop.mp4",
     ctaPrimary: { text: "Listen to Reels", link: "#voice-over" },
@@ -54,10 +54,10 @@ const SITE_DATA = {
 
   // ── PHOTO GRID (4 images below hero) ───────────────────────
   photoGrid: [
-    { src: "assets/images/grid/grid-1.jpg", alt: "Allison Beteta in the recording studio" },
-    { src: "assets/images/grid/grid-2.jpg", alt: "Allison Beteta behind the scenes" },
-    { src: "assets/images/grid/grid-3.jpg", alt: "Allison Beteta headshot" },
-    { src: "assets/images/grid/grid-4.jpg", alt: "Allison Beteta lifestyle photo" }
+    { src: "assets/images/grid/grid-1.webp", alt: "Allison Beteta in the recording studio" },
+    { src: "assets/images/grid/grid-2.webp", alt: "Allison Beteta behind the scenes" },
+    { src: "assets/images/grid/grid-3.webp", alt: "Allison Beteta headshot" },
+    { src: "assets/images/grid/grid-4.webp", alt: "Allison Beteta lifestyle photo" }
   ],
 
   // ── VOICE OVER REELS ───────────────────────────────────────
@@ -93,12 +93,6 @@ const SITE_DATA = {
       src: "assets/audio/reels/spanish-singing.mp3",
       duration: "0:24",
       category: "singing"
-    },
-    {
-      title: "Dubbing Reel",
-      src: "assets/audio/reels/dubbing-reel.mp3",
-      duration: "1:30",
-      category: "dubbing"
     }
   ],
 
@@ -183,7 +177,7 @@ const SITE_DATA = {
 
   // ── ABOUT SECTION ──────────────────────────────────────────
   about: {
-    image: "assets/images/about/about-photo.jpg",
+    image: "assets/images/about/about-photo.webp",
     bio: [
       "Allison Beteta is a first generation Latina with roots in Nicaragua and Mexico. Currently based in Los Angeles and fluent in Spanish, Allison earned her BFA in Musical Theatre from AMDA College and Conservatory of the Performing Arts in 2018.",
       "Allison has worked on Marvel's \"Runaways\", \"Medusa\", a new musical by the Tony Nominated Deaf West Theater and various theaters and film productions around Los Angeles.",
